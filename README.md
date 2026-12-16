@@ -2,8 +2,8 @@
 <table>
   <thead><tr><th>Книга</th><th>Автор</th><th>Позиция</th><th>Страниц</th><th>Прочитано</th><th>Порядок</th></tr></thead>
   <tbody>
-    <tr><td>И в трещинах зеркальный круг</td><td>Агата Кристи</td><td align="right">151</td><td align="right">256</td><td align="center">❌✅</td><td align="right">13</td></tr>
-    <tr><td>Карибская тайна</td><td>Агата Кристи</td><td align="right">0</td><td align="right">256</td><td align="center">❌</td><td align="right">14</td></tr>
+    <tr><td>И в трещинах зеркальный круг</td><td>Агата Кристи</td><td align="right">256</td><td align="right">256</td><td align="center">✅</td><td align="right">13</td></tr>
+    <tr><td>Карибская тайна</td><td>Агата Кристи</td><td align="right">5</td><td align="right">256</td><td align="center">❌</td><td align="right">14</td></tr>
     <tr><td>Отель "Бертрам"</td><td>Агата Кристи</td><td align="right">0</td><td align="right">256</td><td align="center">❌</td><td align="right">15</td></tr>
     <tr><td>Немезида</td><td>Агата Кристи</td><td align="right">0</td><td align="right">256</td><td align="center">❌</td><td align="right">17</td></tr>
     <tr><td>Как писать книги</td><td>Стивен Кинг</td><td align="right">0</td><td align="right">320</td><td align="center">❌</td><td align="right">18</td></tr>
