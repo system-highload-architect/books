@@ -1,4 +1,4 @@
-<h3>1</h3>
+<h3>План на 2027: сюжет, лор, история, тайна, смысл и прочее</h3>
 <table>
   <thead><tr><th>Книга</th><th>Автор</th><th>Позиция</th><th>Страниц</th><th>Прочитано</th><th>Порядок</th></tr></thead>
   <tbody>
@@ -291,25 +291,7 @@
   </tbody>
 </table>
 
-<h3>2</h3>
-<table>
-  <thead><tr><th>Книга</th><th>Автор</th><th>Позиция</th><th>Страниц</th><th>Прочитано</th><th>Порядок</th></tr></thead>
-  <tbody>
-    <tr><td>Шейдеры и эффекты в Unity. Книга рецептов</td><td>Кенни Ламмерс</td><td align="right">0</td><td align="right">275</td><td align="center">❌</td><td align="right">20</td></tr>
-  </tbody>
-</table>
-
-<h3>3</h3>
-<table>
-  <thead><tr><th>Книга</th><th>Автор</th><th>Позиция</th><th>Страниц</th><th>Прочитано</th><th>Порядок</th></tr></thead>
-  <tbody>
-    <tr><td>Unity 5x Программирование искуственного ителлекта в играх</td><td>Хорхе Паласиос</td><td align="right">0</td><td align="right">274</td><td align="center">❌</td><td align="right">1</td></tr>
-    <tr><td>Unity для разработчика. Мобильные мультиплатформенные игры</td><td>Джон Мэннинг, Пэрис Батфлид-Эддисон</td><td align="right">0</td><td align="right">352</td><td align="center">❌</td><td align="right">3</td></tr>
-    <tr><td>Конкурентность в C#</td><td>Стивен Клири</td><td align="right">0</td><td align="right">304</td><td align="center">❌</td><td align="right">6</td></tr>
-  </tbody>
-</table>
-
-<h3>4</h3>
+<h3>План на 2028 год (MVP): механики, геймплей, уроки</h3>
 <table>
   <thead><tr><th>Книга</th><th>Автор</th><th>Позиция</th><th>Страниц</th><th>Прочитано</th><th>Порядок</th></tr></thead>
   <tbody>
